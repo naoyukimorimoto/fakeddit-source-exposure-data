@@ -1,0 +1,68 @@
+{
+  "fixed_utc": "2026-09-18T05:11:42.055185+00:00",
+  "purpose": "Main 192 source configurations repeated with two new train AND test sampling seeds; models unchanged.",
+  "new_sampling_seed_bases": [
+    10042,
+    20042
+  ],
+  "reference_sampling_seed_base": 42,
+  "source_configs": 192,
+  "excluded": "64 low-n supplementary configurations; additional deduplication intervention; pretrained encoders",
+  "train_per_class": 5000,
+  "test_per_class": 400,
+  "labels_original": [
+    0,
+    1,
+    2,
+    5
+  ],
+  "train_seed_formula": "base + combo_id + original_label*1009",
+  "test_seed_formula": "base + combo_id + original_label*2027",
+  "rng": "numpy.random.default_rng; choice without replacement, official filtered row order",
+  "classifier_random_state_formula": "42 + combo_id (fixed across sampling repeats)",
+  "pos_parameters": {
+    "C": 1.0,
+    "kernel": "rbf",
+    "gamma": "scale",
+    "tol": 0.001,
+    "cache_size": 512.0,
+    "shrinking": true,
+    "probability": false,
+    "class_weight": null,
+    "max_iter": -1,
+    "decision_function_shape": "ovr",
+    "break_ties": false
+  },
+  "vocab_parameters": {
+    "ngram_range": [
+      1,
+      2
+    ],
+    "min_df": 2,
+    "max_features": 50000,
+    "sublinear_tf": true,
+    "lowercase": true,
+    "norm": "l2",
+    "use_idf": true,
+    "smooth_idf": true
+  },
+  "linear_svm_parameters": {
+    "C": 1.0,
+    "dual": "auto",
+    "tol": 0.0001,
+    "max_iter": 1000
+  },
+  "pos_representation": "36 raw counts; TextBlob Pattern; no normalization/selection",
+  "test_used_for_tuning": false,
+  "exact_title_deduplication": false,
+  "deduplication_note": "Sampling-only replication of Stage01/02, not the Stage05 deduplication protocol. Exact/near duplicates remain.",
+  "new_models_planned": 1536,
+  "new_paired_comparisons_planned": 768,
+  "new_split_pairs_planned": 384,
+  "references_are_inherited_not_new_fits": true,
+  "saved_model_combos": [
+    0,
+    8
+  ],
+  "model_choice_or_stopping_based_on_score": false
+}

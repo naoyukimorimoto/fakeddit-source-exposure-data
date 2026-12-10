@@ -1,0 +1,68 @@
+{
+  "stage": 5,
+  "fixed_utc": "2026-09-17T23:19:05.229739+00:00",
+  "purpose": "Retrained exact clean_title train-test overlap sensitivity, with fixed test IDs and exact class-source training counts",
+  "n_conditions": 256,
+  "n_train_per_class": 5000,
+  "n_test_main_per_class": 400,
+  "n_test_supplementary_per_class": 40,
+  "classes": [
+    0,
+    1,
+    2,
+    5
+  ],
+  "methods": [
+    "vocab_tfidf",
+    "pos_rbf"
+  ],
+  "key": "clean_title filled missing with empty string; exact Python string equality; no additional casefold, strip, Unicode normalization or fuzzy matching; empty string also checked",
+  "filter": "For each combo, remove every training row with title equal to any fixed test title, in both conditions across all labels/sources",
+  "replacement": "Keep all original unflagged training IDs in original positions; for each label/source group, uniformly refill removed positions without replacement from the same group; disallow all baseline training IDs and all test titles",
+  "replacement_seed": "20260918 + 2 * combo_id + (condition == unseen), group iteration sorted by original label then source",
+  "if_insufficient_pool": "Fail and report; no silent relaxation",
+  "post_rows_deduplicated_within_training": false,
+  "post_rows_deduplicated_within_test": false,
+  "near_duplicates_removed": false,
+  "test_labels_used_for_title_filter": false,
+  "baseline": "Stage01 vocab_tfidf and Stage02 POS recorded predictions; NOT newly refit baseline unless marked control",
+  "tfidf": {
+    "ngram_range": [
+      1,
+      2
+    ],
+    "min_df": 2,
+    "max_features": 50000,
+    "sublinear_tf": true
+  },
+  "LinearSVC": {
+    "C": 1.0,
+    "dual": "auto",
+    "tol": 0.0001,
+    "max_iter": 1000,
+    "random_state": "42+combo_id"
+  },
+  "POS": {
+    "tags": 36,
+    "representation": "raw counts; no scaling or normalization",
+    "tagger": "textblob.en.tag 0.19.0",
+    "features": "Stage02 feature cache checked against data and resources before use"
+  },
+  "SVC": {
+    "C": 1.0,
+    "kernel": "rbf",
+    "gamma": "scale",
+    "tol": 0.001,
+    "cache_size": 512.0,
+    "shrinking": true,
+    "probability": false,
+    "max_iter": -1
+  },
+  "saved_model_combos": [
+    0,
+    8,
+    16,
+    192
+  ],
+  "independent_seed_repeats": 0
+}

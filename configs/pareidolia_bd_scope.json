@@ -1,0 +1,30 @@
+{
+  "experiment_id": "pareidolia-bd-6cases-ft42",
+  "research_question": "Does changing the other three class training pools alter the RoBERTa vs Word False Connection F1 gap when pareidolia exposure is absent?",
+  "case_ids": [
+    0,
+    64,
+    81,
+    97,
+    161,
+    176
+  ],
+  "case_selection": "All six pareidolia cases in the 24-case comparison, selected after inspecting its class-wise results.",
+  "case_formula": null,
+  "sentinel_sorted_positions": [],
+  "additional_seeds": [],
+  "main_fits": 12,
+  "additional_fits": 0,
+  "maximum_attempts": 12,
+  "BD_paired_fit_budget": 24,
+  "conditions": [
+    "B",
+    "D"
+  ],
+  "primary_metric": "False Connection F1",
+  "primary_contrast": "H_pp = 100 * ((FC_F1_roberta_B - FC_F1_word_B) - (FC_F1_roberta_D - FC_F1_word_D))",
+  "secondary_metric": "four-class macro_f1 and accuracy",
+  "aggregation": "Equal weight over the six paired cases at extraction and fine-tuning seed 42.",
+  "full_finetuned_checkpoints_saved": true,
+  "interpretation_boundary": "The other three class pools change jointly. The contrast does not identify an individual class effect."
+}

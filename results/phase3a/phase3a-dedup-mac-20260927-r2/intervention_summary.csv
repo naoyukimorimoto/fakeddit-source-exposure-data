@@ -1,0 +1,7 @@
+condition,measure,mean,min,max,sum
+seen,removed_training_rows,15.645833333333334,4,40,3004
+unseen,removed_training_rows,3.3541666666666665,0,15,644
+seen,baseline_matched_test_rows,11.958333333333334,3,26,2296
+unseen,baseline_matched_test_rows,3.421875,0,14,657
+seen,baseline_distinct_shared_titles,11.015625,3,23,2115
+unseen,baseline_distinct_shared_titles,3.1354166666666665,0,12,602

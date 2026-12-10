@@ -1,0 +1,264 @@
+{
+  "files": {
+    "configs/data_manifest.csv": {
+      "bytes": 473,
+      "sha256": "fbe8fdb978265764a06775ec0422c7cfae88e56f6b76376acd6d2a11b8ce5402"
+    },
+    "configs/dedup_protocol.json": {
+      "bytes": 2260,
+      "sha256": "e87065404b4eb3677dec7b975032af51f8e679b4ca8d66196e72861ff065bbd6"
+    },
+    "configs/pareidolia_bd_scope.json": {
+      "bytes": 1118,
+      "sha256": "2c38b59f68ddaabde63e90e4d11d152e0c797f1591e46c00128260e620b1a11c"
+    },
+    "configs/pretrained_roberta_cases.csv": {
+      "bytes": 1883,
+      "sha256": "92f8405d50117c32aa02add69497bd5edcffcfdc47a3a7aa5f00bbe0b7836505"
+    },
+    "configs/pretrained_roberta_checkpoint.json": {
+      "bytes": 2840,
+      "sha256": "413d83525d9e16f5898fc970b06a00c7935730ccb831f5fda98e64b6e2c7e751"
+    },
+    "configs/pretrained_roberta_protocol.json": {
+      "bytes": 3675,
+      "sha256": "dc489f4873ac50e982b80c793b7a612a1b3092e3268c1b1b1833d31906aa49b4"
+    },
+    "configs/sampling_protocol.json": {
+      "bytes": 1989,
+      "sha256": "c3de30f691ed129009817faf4a43d14c9e8668595612834845e30f494c9790da"
+    },
+    "configs/source4_combinations.csv": {
+      "bytes": 18391,
+      "sha256": "0d1c39da11604fb79a8f2a600b3f1733002a1bb0da4594cb898bcde20c34a068"
+    },
+    "results/analysis/pareidolia_bd_official/case_contrasts.csv": {
+      "bytes": 782,
+      "sha256": "407c2b641ab3ca441bbacda4a8f23c034f60c10cd422f90e8a60d6cf974e5e51"
+    },
+    "results/analysis/pareidolia_bd_official/case_evaluations.csv": {
+      "bytes": 3283,
+      "sha256": "3f2153b43f462aafa19efa4439addc9f9a4f4f2f0f1d616f75ad6927d2052392"
+    },
+    "results/analysis/pareidolia_bd_official/source_contrasts.csv": {
+      "bytes": 1083,
+      "sha256": "9519727e687a562e701589f9bd7f229354bbf3b012a4faf2cb9a6249afc09212"
+    },
+    "results/analysis/same24_model_gap/case_model_gaps.csv": {
+      "bytes": 7213,
+      "sha256": "61266b8c5228682f6cc10d1d8a63b58f2ed8795f85021eddc894a92c2b1135ed"
+    },
+    "results/analysis/same24_model_gap/class_source_summary.csv": {
+      "bytes": 4450,
+      "sha256": "48b0d03b9119da84b807194440054b7b6faa58c4b722ee1acfccdc6db7027f4e"
+    },
+    "results/analysis/same24_model_gap/classwise_per_case.csv": {
+      "bytes": 19742,
+      "sha256": "bac17ed3293285c42143d0f22a99c35f8ee87b917ea2b2f04a54e17a19774ee9"
+    },
+    "results/analysis/same24_model_gap/classwise_summary.csv": {
+      "bytes": 1566,
+      "sha256": "4301c873eb96e95e13fa626c17a061b0d5e1f8431a5b937b90973153ff1d1516"
+    },
+    "results/analysis/same24_model_gap/subreddit_summary.csv": {
+      "bytes": 9909,
+      "sha256": "89ae47d9819197a75e3de0c18c7ea085ad58be7dece13f4c8bb6f8a3911b2731"
+    },
+    "results/paper/roberta-evidence-20260922/roberta_classwise_per_case.csv": {
+      "bytes": 12384,
+      "sha256": "c98120b54253e6c1465c56738f4976d87bad91c20ee2efdc89695e46dbb12bab"
+    },
+    "results/paper/roberta-evidence-20260922/roberta_classwise_summary.csv": {
+      "bytes": 1051,
+      "sha256": "07ceeabce1b49dddb18d4a79a11a7ce7216cc08820bb9c3a59963a70f54b1057"
+    },
+    "results/paper/roberta-evidence-20260922/roberta_confusion_mean.csv": {
+      "bytes": 2182,
+      "sha256": "6b404d7e8e1d008f33790298c5d61a7a2197bf798205519e25059d1b03f68f5b"
+    },
+    "results/paper/roberta-evidence-20260922/roberta_confusion_per_case.csv": {
+      "bytes": 36139,
+      "sha256": "1c2fd8868fdb0145d3554bc0e5bb521085983e3c5175da8f553ad9236d5a4e46"
+    },
+    "results/paper/roberta-evidence-20260922/roberta_sentinel_summary.csv": {
+      "bytes": 644,
+      "sha256": "dbf680ccb8760f9888cdf2965792d6c464c03fd890b3f15f71108d8a8029e9e1"
+    },
+    "results/paper/roberta-evidence-20260922/same24_pairs.csv": {
+      "bytes": 12756,
+      "sha256": "c646b6fe50a4c5f0b283ced0424c98aadc86a397be5bef295733a2c2c9a112c1"
+    },
+    "results/paper/roberta-evidence-20260922/same24_summary.csv": {
+      "bytes": 788,
+      "sha256": "3c3e83924b2f2a3dbec611abe7aa94353ce8ae467d15344a153c9298cb9c4c4b"
+    },
+    "results/phase2b/full-c1c2-macos-arm64-20260920T153200Z/pos_base10042_c000-031_evaluations.csv": {
+      "bytes": 57037,
+      "sha256": "6ef32e5c2a12ca8b2ea526af8e044bb598053592c1fa779ba3d8d31b37cafc95"
+    },
+    "results/phase2b/full-c1c2-macos-arm64-20260920T153200Z/pos_base10042_c032-063_evaluations.csv": {
+      "bytes": 57327,
+      "sha256": "19a56ef3f02644bdac6f0062855eab626a63efd61ba5ca95cca1a49374d95f67"
+    },
+    "results/phase2b/full-c1c2-macos-arm64-20260920T153200Z/pos_base10042_c064-095_evaluations.csv": {
+      "bytes": 56864,
+      "sha256": "66334a18574312d44178c983ad9f7dece59fa8e94f0cdbbc93ef75fa6f4f61a0"
+    },
+    "results/phase2b/full-c1c2-macos-arm64-20260920T153200Z/pos_base10042_c096-127_evaluations.csv": {
+      "bytes": 56980,
+      "sha256": "eb6d090487d68df8dec1a77b60feae2774100a7f8bc70bc7306e86e33cda7e91"
+    },
+    "results/phase2b/full-c1c2-macos-arm64-20260920T153200Z/pos_base10042_c128-159_evaluations.csv": {
+      "bytes": 56741,
+      "sha256": "6a28a529911987e7e9f71de219bc230ab0fbc9c6b75420a5842c5c264c42dbdf"
+    },
+    "results/phase2b/full-c1c2-macos-arm64-20260920T153200Z/pos_base10042_c160-191_evaluations.csv": {
+      "bytes": 57146,
+      "sha256": "8915d6860eea995184a022bdc2b777805db834e9a6c3736cd0a70ef2016597e4"
+    },
+    "results/phase2b/full-c1c2-macos-arm64-20260920T153200Z/pos_base20042_c000-031_evaluations.csv": {
+      "bytes": 57191,
+      "sha256": "b038ac7e5a086585b8de0f0f24fb96b6b3ac7434d3e0046ca0d33bd7af9a9c3f"
+    },
+    "results/phase2b/full-c1c2-macos-arm64-20260920T153200Z/pos_base20042_c032-063_evaluations.csv": {
+      "bytes": 57008,
+      "sha256": "c2630e405f8bbd8139177ff50dfbf2c4cb33f3ece2cea99c6dfb84f889ede60b"
+    },
+    "results/phase2b/full-c1c2-macos-arm64-20260920T153200Z/pos_base20042_c064-095_evaluations.csv": {
+      "bytes": 56975,
+      "sha256": "6ce7a5979ac420a68bd5fc2e7021165a1ec5f22aa6a0d0a01f73e225dbf8b746"
+    },
+    "results/phase2b/full-c1c2-macos-arm64-20260920T153200Z/pos_base20042_c096-127_evaluations.csv": {
+      "bytes": 57028,
+      "sha256": "2b8ddcee9494f1a3ed1faab9751d78a4cd499d1445114ff5a0241486d26233c1"
+    },
+    "results/phase2b/full-c1c2-macos-arm64-20260920T153200Z/pos_base20042_c128-159_evaluations.csv": {
+      "bytes": 56732,
+      "sha256": "6552ca9780daf347e7ebf8660cd39c999ad3aba52b4a2480f9fc8c97f3942fcd"
+    },
+    "results/phase2b/full-c1c2-macos-arm64-20260920T153200Z/pos_base20042_c160-191_evaluations.csv": {
+      "bytes": 57254,
+      "sha256": "cca7fb0e23d59e490515933949d6d78ddcd79888d729d0948da763d5e680d122"
+    },
+    "results/phase2b/full-c1c2-macos-arm64-20260920T153200Z/pos_base42_c000-031_evaluations.csv": {
+      "bytes": 53302,
+      "sha256": "d73288e8630f14fb32b3c6cbc44aafff39dd78142720937b8e5ee57a67bc088e"
+    },
+    "results/phase2b/full-c1c2-macos-arm64-20260920T153200Z/pos_base42_c032-063_evaluations.csv": {
+      "bytes": 53619,
+      "sha256": "a0bcdf467f94a3880ea77ff23da61cd072d58941ead8c595eb8266d243495954"
+    },
+    "results/phase2b/full-c1c2-macos-arm64-20260920T153200Z/pos_base42_c064-095_evaluations.csv": {
+      "bytes": 53461,
+      "sha256": "9f473f98f5964b2310b5de0b6755a3872129171291d3a5434488be15733a64ab"
+    },
+    "results/phase2b/full-c1c2-macos-arm64-20260920T153200Z/pos_base42_c096-127_evaluations.csv": {
+      "bytes": 53251,
+      "sha256": "a2e9a8d0219d2474c87e5dcd84877e24e644ee5040c8008fcd53ce2a5ec68788"
+    },
+    "results/phase2b/full-c1c2-macos-arm64-20260920T153200Z/pos_base42_c128-159_evaluations.csv": {
+      "bytes": 53563,
+      "sha256": "5daeeec2cb47e900aa140a8cdf0cbde61a0b16ede63a5351510d0f70020e04b5"
+    },
+    "results/phase2b/full-c1c2-macos-arm64-20260920T153200Z/pos_base42_c160-191_evaluations.csv": {
+      "bytes": 53515,
+      "sha256": "3ac7d73e215c2bac7f8fd6a6a6d720a5ce8a20b7bc9d46b69118ebc99f2667f4"
+    },
+    "results/phase2b/full-c1c2-macos-arm64-20260920T153200Z/seed_summary.csv": {
+      "bytes": 1240,
+      "sha256": "03cce2d7d014e9b7ef974c72ea73a0fe6a8d0cde24e7f4104093f3c842271b38"
+    },
+    "results/phase2b/full-c1c2-macos-arm64-20260920T153200Z/word_base10042_c000-031_evaluations.csv": {
+      "bytes": 57780,
+      "sha256": "218386fd7b3149f3a0868e1ea7986dd35b247a307e5b2466e6f547c446350759"
+    },
+    "results/phase2b/full-c1c2-macos-arm64-20260920T153200Z/word_base10042_c032-063_evaluations.csv": {
+      "bytes": 57850,
+      "sha256": "f5b70e1728f0c4fd3f31f74a496ef373250da0863223b7658f5699b8c778627f"
+    },
+    "results/phase2b/full-c1c2-macos-arm64-20260920T153200Z/word_base10042_c064-095_evaluations.csv": {
+      "bytes": 57861,
+      "sha256": "4295bf6233935b791dfc51ef0d1ea886b7a2a34af15807ace4126cae08056346"
+    },
+    "results/phase2b/full-c1c2-macos-arm64-20260920T153200Z/word_base10042_c096-127_evaluations.csv": {
+      "bytes": 57943,
+      "sha256": "a7e84229412988ccdf47fd528e89873041b8b35b59fe908fd6f55c8edd5f61d9"
+    },
+    "results/phase2b/full-c1c2-macos-arm64-20260920T153200Z/word_base10042_c128-159_evaluations.csv": {
+      "bytes": 57683,
+      "sha256": "4bc4a09484ddcc55bf5172bbba5bd0052a1bc118ee3529e1348fed84ee9759c0"
+    },
+    "results/phase2b/full-c1c2-macos-arm64-20260920T153200Z/word_base10042_c160-191_evaluations.csv": {
+      "bytes": 57955,
+      "sha256": "ee77307151aa97957e6627eecc54e1e714c6a26de0c6c5e527742165e591246f"
+    },
+    "results/phase2b/full-c1c2-macos-arm64-20260920T153200Z/word_base20042_c000-031_evaluations.csv": {
+      "bytes": 57855,
+      "sha256": "cfb33420edbd45506e3bd296afa52ea919acab19f0e26972ba78af56694ced94"
+    },
+    "results/phase2b/full-c1c2-macos-arm64-20260920T153200Z/word_base20042_c032-063_evaluations.csv": {
+      "bytes": 57896,
+      "sha256": "00deb3d9ee135404d0a2b817c0feff0b9ca79fce6e71a0621e475e8a69d1fcec"
+    },
+    "results/phase2b/full-c1c2-macos-arm64-20260920T153200Z/word_base20042_c064-095_evaluations.csv": {
+      "bytes": 57720,
+      "sha256": "5d4369da7092f25378303cc1caddaee9b8c372cb2e2a0bea31e2adfdca0f9422"
+    },
+    "results/phase2b/full-c1c2-macos-arm64-20260920T153200Z/word_base20042_c096-127_evaluations.csv": {
+      "bytes": 57863,
+      "sha256": "7632060be122d50492aca8cd71f9af8cd59cb5ce3d12a9ef08be62404c5107cf"
+    },
+    "results/phase2b/full-c1c2-macos-arm64-20260920T153200Z/word_base20042_c128-159_evaluations.csv": {
+      "bytes": 57779,
+      "sha256": "efd1e56f27fb262173c96fc8d027129e29f39f89089ad6bec0ba7c91db2e1ed0"
+    },
+    "results/phase2b/full-c1c2-macos-arm64-20260920T153200Z/word_base20042_c160-191_evaluations.csv": {
+      "bytes": 57944,
+      "sha256": "de295ce12247ec21fb8107662a9020881743492c4dde4e7b6dd82f31c34ecd9b"
+    },
+    "results/phase2b/full-c1c2-macos-arm64-20260920T153200Z/word_base42_c000-031_evaluations.csv": {
+      "bytes": 53767,
+      "sha256": "38be3fd6d85a6eff0661324c0b3f263ac8d81fa4f372354aff37d6109091787a"
+    },
+    "results/phase2b/full-c1c2-macos-arm64-20260920T153200Z/word_base42_c032-063_evaluations.csv": {
+      "bytes": 53903,
+      "sha256": "6d278ea4b67b3dcc6c7e748dbba316d05022e631191e0a380fe0cb045d89c5a0"
+    },
+    "results/phase2b/full-c1c2-macos-arm64-20260920T153200Z/word_base42_c064-095_evaluations.csv": {
+      "bytes": 53745,
+      "sha256": "b79dd6108690b3b58c37dc4c39db410722bc133b1d373045286a61e2bd40dcb2"
+    },
+    "results/phase2b/full-c1c2-macos-arm64-20260920T153200Z/word_base42_c096-127_evaluations.csv": {
+      "bytes": 53731,
+      "sha256": "6a88a5be7edef476ea14ce696b1ffd31ef9a6d1b35d3fba196a49eca41ebd45e"
+    },
+    "results/phase2b/full-c1c2-macos-arm64-20260920T153200Z/word_base42_c128-159_evaluations.csv": {
+      "bytes": 53787,
+      "sha256": "e51963e29632bd5d267976d31f8d428532a75e3084cde0a4a6c1263155c9c051"
+    },
+    "results/phase2b/full-c1c2-macos-arm64-20260920T153200Z/word_base42_c160-191_evaluations.csv": {
+      "bytes": 53768,
+      "sha256": "a3af49fea8a137d6104a14a25d408c976957dbaa5ac99de44a1600cd9decbf86"
+    },
+    "results/phase3a/phase3a-dedup-mac-20260927-r2/canonical_evaluations.csv": {
+      "bytes": 529526,
+      "sha256": "49d26e04312889b3ba474112dc06a9ce3d6ec2ac90a0251038093a90d4f1c499"
+    },
+    "results/phase3a/phase3a-dedup-mac-20260927-r2/canonical_results.csv": {
+      "bytes": 1124,
+      "sha256": "7597ed06c2611947cdcdb44f212b3f6c8ab00f6bdaa9555622594efb4b0c80e4"
+    },
+    "results/phase3a/phase3a-dedup-mac-20260927-r2/intervention_summary.csv": {
+      "bytes": 385,
+      "sha256": "20c76fc21062c3c291feb1234d1dd14786f12a362598c38dd737852f28908507"
+    },
+    "results/pretrained_roberta/pretrained-roberta24-macstudio-mps-20260921-r1/final/per_evaluation.csv": {
+      "bytes": 19300,
+      "sha256": "56bf9b6cc293a5865bb04389ccae9eba772bc64e35f1fbeda7dc72f7266bfc8d"
+    },
+    "results/pretrained_roberta/pretrained-roberta24-macstudio-mps-20260921-r1/final/sentinel_pairs.csv": {
+      "bytes": 1221,
+      "sha256": "589c3bfa0680344f670ba0a3ad2052ab00bbb6d1eebbe46efc86bae58d2ab6a8"
+    }
+  }
+}
