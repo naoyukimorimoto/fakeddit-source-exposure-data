@@ -6,4 +6,6 @@ This dataset contains case-level scores, aggregate results and the experimental 
 
 The original Fakeddit dataset is available from its [creators](https://github.com/entitize/Fakeddit); it is not redistributed here. This dataset does not include executable experiment, analysis or plotting software, post-level records or predictions, feature caches or trained model files.
 
-The dataset is a private preparation copy. The final deposit, version, access conditions and authorization to license the materials are not yet established.
+## License
+
+The original research results, study-authored experimental settings, and accompanying documentation are licensed under the [Creative Commons Attribution 4.0 International license (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/), to the extent that the author owns or is authorized to license the relevant rights. See [LICENSE.md](LICENSE.md) for the scope of the license, attribution, and third-party materials.
